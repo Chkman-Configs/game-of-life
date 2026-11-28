@@ -1,0 +1,21 @@
+Game of Life - Licence
+
+Copyright (c) 2025-2026 the author of Game of Life. All rights reserved.
+
+Game of Life is freeware. You may install and use it free of charge, on as
+many computers as you like. You may give copies to other people, but only
+copies of the unmodified download (the Setup program or the portable zip,
+including this file), and only free of charge.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN
+ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
+WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+Other software:
+- The .NET runtime built into GameOfLife.exe is Microsoft software licensed
+  under the MIT licence. See THIRD-PARTY-NOTICES.txt.
+- FFmpeg is not included. It is a separate program that you install
+  yourself, under its own licence.
